@@ -1,0 +1,32 @@
+title: Privacy Policy | Brookfield Elite Tree Removal
+desc: How Brookfield Elite Tree Removal collects, uses and protects information submitted through this website.
+h1: Privacy Policy
+crumb: Privacy Policy
+noform: 1
+---
+## Privacy Policy
+This policy explains what information Brookfield Elite Tree Removal ("we", "us") collects through https://brookfieldelitetreeremoval.com, how it is used and the choices you have. It applies to this website only.
+
+### Information you give us
+When you submit an estimate request or contact form we collect the details you enter: your name, phone number, email address, project address, city, ZIP code, the type of service, whether the property is residential or commercial, your project description and any photo you choose to attach.
+
+### How we use it
+We use this information to respond to your request, prepare an estimate, schedule and carry out work in the Brookfield, Wisconsin area, and keep ordinary business records. We do not sell your personal information.
+
+### Service providers
+Form submissions, website hosting and email are handled by third-party providers who process the information on our behalf. The embedded Google Map in the footer is provided by Google and is subject to Google's own privacy policy. Web fonts are loaded from Google Fonts.
+
+### Cookies and analytics
+This website does not require an account. If analytics or advertising tools are added in future, this policy will be updated to describe them.
+
+### Retention and security
+We keep request details for as long as needed to serve you and to meet legal and accounting obligations. We take reasonable steps to protect information, but no method of transmission over the internet is completely secure.
+
+### Your choices
+You may ask us to correct or delete the information you submitted by contacting us through the [contact page](/contact/).
+
+### Children
+This website is intended for adults arranging property services and is not directed at children under 13.
+
+### Changes
+We may update this policy from time to time. The current version will always be posted on this page.

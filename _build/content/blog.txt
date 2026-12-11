@@ -1,0 +1,14 @@
+title: Tree Care Blog | Brookfield Elite Tree Removal
+desc: Practical tree care articles for Brookfield, WI homeowners: seasonal pruning, storm preparation, spotting hazardous trees and more.
+h1: Tree Care Notes for Brookfield Homeowners
+kicker: Blog
+lead: Short, practical articles about looking after trees in southeastern Wisconsin.
+hero: winter-fallen-tree-snow
+crumb: Blog
+---
+## Latest articles
+### [Why winter is pruning season for Brookfield's oaks](/blog/winter-oak-pruning/)
+Oak wilt is the reason arborists in Wisconsin leave oaks alone in spring and early summer. Here is how the timing works and what to do if an oak is damaged in a storm.
+
+### [A ten-minute walk that finds tree problems early](/blog/yard-tree-walk/)
+You do not need training to notice when a tree has changed. This simple twice-a-year routine catches most issues while they are still inexpensive to fix.

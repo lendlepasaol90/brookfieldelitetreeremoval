@@ -1,0 +1,11 @@
+title: Gallery | Tree Removal, Trimming & Stump Grinding Photos
+desc: Photos illustrating tree removal, trimming, pruning, stump grinding and storm cleanup services offered by Brookfield Elite Tree Removal.
+h1: Our Work in Pictures
+kicker: Gallery
+lead: A visual guide to the kinds of tree work we carry out around Brookfield.
+hero: tree-pruning-dormant-crown
+crumb: Gallery
+---
+## Tree care, illustrated | cards
+These photographs show the types of work described across this site: climbing and rigging, clearance trimming, pruning, stump grinding, chipping and storm response. Select any image to enlarge it. As we photograph more of our own projects in Brookfield, they will be added here.
+@gallery
