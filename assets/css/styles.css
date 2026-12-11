@@ -1,7 +1,7 @@
 /* Brookfield Elite Tree Removal — natural / architectural identity */
 :root{
   --forest:#1f3a2b; --forest-2:#16291f; --olive:#6f7a4b; --olive-soft:#dfe2cf;
-  --paper:#faf7f1; --beige:#ece4d4; --sand:#d9cdb6; --char:#262a27; --gray:#7b817c; --line:#ddd6c6;
+  --paper:#faf7f1; --beige:#ece4d4; --sand:#d9cdb6; --char:#262a27; --gray:#636963; --line:#ddd6c6;
   --serif:"Fraunces",Georgia,serif; --sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
   --wrap:1200px; --r:4px; --ease:cubic-bezier(.2,.7,.2,1);
 }
