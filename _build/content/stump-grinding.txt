@@ -21,6 +21,7 @@ That is different from complete root-system excavation. Grinding removes the vis
 We want to be direct about this, because "stump removal" is sometimes advertised in a way that suggests every root disappears. With grinding, it does not. If a project truly requires roots to be dug out, for instance where a foundation or utility trench will pass through the spot, that is excavation work, and we will tell you that up front and help you decide who should do it.
 
 ## Stump services we provide | plain
+@img cut-trunk-sections-on-lawn
 ### Residential stump grinding
 Front and backyard stumps, including those behind fences and in tight side yards. Compact machines fit through a standard garden gate.
 
@@ -63,6 +64,7 @@ For a lawn repair, hauling the chips and backfilling with topsoil gives the best
 If you are replanting a tree, it is better to shift the new one a few feet from the old stump. The soil there is full of old roots and grinding debris, and a fresh planting does better in undisturbed ground nearby.
 
 ## Why grind a stump at all? | plain
+@img autumn-aerial-wooded-home
 - **Usable space.** The area can be mowed, planted, paved or played on again.
 - **Appearance.** A yard without stumps simply looks finished.
 - **Fewer sprouts.** Many species resprout from the stump for years. Grinding removes the source.

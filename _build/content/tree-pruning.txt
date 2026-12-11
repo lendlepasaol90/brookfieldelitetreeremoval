@@ -14,6 +14,7 @@ A tree cannot heal the way skin does. When a branch is removed, the tree walls o
 Our pruning work in Brookfield is aimed at the long-term soundness of the tree. We remove what is dead, diseased, broken or badly attached. We guide young trees into a strong shape. We take weight off limbs that are showing strain. And we stop when the tree has had enough for one season, even if there is more that could be done.
 
 ## How pruning differs from trimming
+@img pruning-saw-cutting-small-branch
 The two words get swapped constantly, so here is how we use them.
 
 [Tree trimming](/tree-trimming/) starts from the property. The question is what needs to be clear, tidy or smaller: branches off the roof, a walk opened up, an overgrown canopy brought into proportion.
@@ -23,6 +24,7 @@ Pruning starts from the tree. The question is what this particular tree needs in
 A trimming job can be judged from the driveway. A pruning job is judged in ten years, by a tree that is still standing and still sound.
 
 ## Types of pruning we perform | plain
+@img arborist-roped-in-beech-crown
 ### Tree health pruning
 Removal of dead, dying and diseased wood so the tree can put its energy into healthy growth and close its wounds cleanly.
 

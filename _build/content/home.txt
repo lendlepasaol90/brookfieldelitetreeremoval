@@ -60,6 +60,7 @@ Summer thunderstorm lines, heavy wet snow in March, an ice event every few winte
 Once the scene is safe, our [emergency tree service](/emergency-tree-service/) focuses on the hazard, not the whole cleanup. We take weight off the structure, clear the driveway or entry, bring down hanging limbs, and make the tree stable. The remaining removal and stump work can then be scheduled calmly, often after your insurer has seen the damage. We do not publish a guaranteed arrival time, because after a regional storm nobody can keep that promise honestly. What we can do is tell you where you are in the queue and what to do while you wait.
 
 ## Residential tree care for Brookfield homeowners
+@img home-white-colonial-mature-trees
 Most of our customers are homeowners, and most residential jobs involve tight working room. There is a swing set, a perennial bed someone has tended for fifteen years, an invisible dog fence, a septic field or a paver patio between the truck and the tree. We plan around those things. Plywood or ground mats go down where equipment crosses lawn. Limbs are lowered instead of dropped when something breakable is underneath. Rakes and blowers come out at the end.
 
 We are also glad to simply look at a tree and talk it through. Is the lean new? Is that mushroom at the base a problem? Should the silver maple by the garage be reduced or replaced? A short conversation on site often saves a homeowner from either an unnecessary removal or an expensive surprise.
@@ -71,6 +72,7 @@ Office parks along Bluemound Road, retail centers near Brookfield Square, church
 We provide removal, clearance trimming, structural pruning, stump grinding and storm response for commercial sites, with written scopes that a property manager can hand to an association or include in a budget. If you manage several trees across a large site, we can walk it with you and sort the work into what needs attention now, what can wait a season, and what is fine.
 
 ## Why professional tree care matters | plain
+@img arborist-with-chainsaw-beside-trunk
 Tree work looks simple from the ground. A chainsaw, a ladder, an afternoon. The trouble is that wood under tension does not behave the way people expect. A limb that seems to be resting on the roof may be holding the rest of the tree up. A trunk with a hollow center can break above the cut instead of hinging. A ladder leaned on the branch being cut leaves with the branch.
 
 Hiring a tree service is partly about equipment, but mostly about judgment: reading how a tree is loaded, deciding the order of cuts, and knowing when a job needs a rope, a lift or a different day. It is also about the tree itself. A bad cut made in thirty seconds can open a wound that decays for decades. Proper cuts, made in the right season and the right place, are the cheapest long-term care a tree can get.
@@ -106,6 +108,7 @@ Four real seasons shape every tree here. Knowing what each one does is the first
 **Fall.** With the leaves down, the structure of a tree is finally visible. Dead limbs, crossing branches and old storm damage are easy to spot, and the ground is firm enough for equipment. It is a sensible season to deal with whatever you noticed over the summer.
 
 ## Tree maintenance worth doing between visits | plain
+@img lawn-conifer-mulched-bed
 You do not need to be an arborist to notice when something has changed. A slow walk around the yard twice a year, once in leaf and once after the leaves drop, catches most problems early. Here is what to look for.
 
 - Dead branches in the upper crown, especially ones over a roof, drive or play area
@@ -119,6 +122,7 @@ You do not need to be an arborist to notice when something has changed. A slow w
 None of these automatically means removal. They do mean the tree deserves a closer look. Between visits, the best things an owner can do are simple: keep mowers and string trimmers away from the bark, do not pile soil or mulch against the trunk, water young trees through dry spells, and resist the urge to cut large limbs yourself.
 
 ## Equipment and work methods
+@img bucket-lift-worker-blue-sky
 The right tool depends on the tree and the site, so we do not arrive with one plan for every yard. Climbers work with ropes, saddles and rigging to dismantle trees where no machine can reach. Aerial lifts make sense where there is firm access and the tree is too weak to climb. Chippers turn brush into a tidy load. Stump grinders come in several sizes, from narrow machines that fit through a garden gate to larger units for big hardwood stumps.
 
 What does not change is the approach: protect the lawn and beds first, control every piece that comes down, keep people out of the drop zone, and leave the site clean. We wear helmets, eye and hearing protection and chainsaw-resistant legwear because the work demands it, and we would sooner reschedule in dangerous wind than push through a job.
@@ -128,6 +132,7 @@ A look at the kind of work we do: removals, trimming, pruning, stump grinding an
 @gallery tree-removal-climber-topping-trunk tree-pruning-loppers stump-cut-flush-lawn emergency-uprooted-tree-yard storm-split-mature-tree stump-wood-chips-ground
 
 ## Serving Brookfield and the communities around it
+@img autumn-maple-lined-street
 Brookfield is home base, and most of our days are spent between Pilgrim Road and 124th Street. We also work regularly in the neighboring communities, all within a short drive.
 @areas
 @stats

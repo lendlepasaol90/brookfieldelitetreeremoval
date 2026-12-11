@@ -1,25 +1,90 @@
 {
- "key": "b", "name": "Brookfield Elite Tree Removal", "city": "Brookfield", "domain": "https://brookfieldelitetreeremoval.com",
- "phone": "", "phone_tel": "",
- "logo_a": "Brookfield Elite", "logo_b": "Tree Removal",
+ "key": "b",
+ "name": "Brookfield Elite Tree Removal",
+ "city": "Brookfield",
+ "domain": "https://brookfieldelitetreeremoval.com",
+ "phone": "",
+ "phone_tel": "",
+ "logo_a": "Brookfield Elite",
+ "logo_b": "Tree Removal",
  "topline": "Tree removal and tree care for Brookfield, Wisconsin and nearby communities",
  "theme_color": "#1f3a2b",
  "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap",
- "panel": "drawer", "hero_style": "b", "hero": "hero-arborists-assessing-tree",
+ "panel": "drawer",
+ "hero_style": "b",
+ "hero": "hero-arborists-assessing-tree",
  "hero_form_title": "Tell us about your trees",
- "hero_points": ["Free written estimates", "Residential and commercial", "Removal, trimming, pruning, stumps, storm work"],
+ "hero_points": [
+  "Free written estimates",
+  "Residential and commercial",
+  "Removal, trimming, pruning, stumps, storm work"
+ ],
  "form_note": "Share a few details and we will follow up to schedule a visit to your property.",
  "footer_blurb": "Tree removal, trimming, pruning, stump grinding and storm response for homes and businesses in Brookfield and the surrounding Waukesha County communities.",
  "final_h": "Ready for a second set of eyes on your trees?",
  "final_p": "Send the address and a short description. We will look at the tree, the access and what sits underneath it, then put a clear scope and price in writing.",
- "areas": ["Brookfield", "Elm Grove", "Waukesha", "New Berlin", "Menomonee Falls", "Pewaukee", "Sussex", "Wauwatosa", "Butler", "West Allis"],
- "stats": [["5", "core tree services"], ["10", "communities served"], ["4", "seasons of tree work"]],
+ "areas": [
+  "Brookfield",
+  "Elm Grove",
+  "Waukesha",
+  "New Berlin",
+  "Menomonee Falls",
+  "Pewaukee",
+  "Sussex",
+  "Wauwatosa",
+  "Butler",
+  "West Allis"
+ ],
+ "stats": [
+  [
+   "5",
+   "core tree services"
+  ],
+  [
+   "10",
+   "communities served"
+  ],
+  [
+   "4",
+   "seasons of tree work"
+  ]
+ ],
  "services": [
-  {"slug": "tree-removal", "name": "Tree Removal", "short": "Tree Removal", "img": "tree-removal-climber-topping-trunk", "blurb": "Planned, sectional removal of dead, failing or poorly placed trees, with the yard protected and the debris gone."},
-  {"slug": "tree-trimming", "name": "Tree Trimming", "short": "Tree Trimming", "img": "tree-trimming-pole-saw", "blurb": "Clearance over roofs, drives and walks, and tidy canopies that still look like trees when we leave."},
-  {"slug": "tree-pruning", "name": "Tree Pruning", "short": "Tree Pruning", "img": "tree-pruning-dormant-crown", "blurb": "Health and structure work: deadwood, crossing limbs, crown thinning, raising and careful reduction."},
-  {"slug": "stump-grinding", "name": "Stump Grinding & Removal", "short": "Stump Grinding", "img": "stump-grinding-tracked-grinder", "blurb": "Stumps ground below grade so you can seed, plant or simply mow straight across."},
-  {"slug": "emergency-tree-service", "name": "Emergency Tree Service", "short": "Emergency Tree Service", "img": "emergency-tree-across-driveway", "blurb": "Storm-damaged, fallen and hanging trees assessed and cleared with safety ahead of speed."}
+  {
+   "slug": "tree-removal",
+   "name": "Tree Removal",
+   "short": "Tree Removal",
+   "img": "tree-removal-climber-topping-trunk",
+   "blurb": "Planned, sectional removal of dead, failing or poorly placed trees, with the yard protected and the debris gone."
+  },
+  {
+   "slug": "tree-trimming",
+   "name": "Tree Trimming",
+   "short": "Tree Trimming",
+   "img": "tree-trimming-pole-saw",
+   "blurb": "Clearance over roofs, drives and walks, and tidy canopies that still look like trees when we leave."
+  },
+  {
+   "slug": "tree-pruning",
+   "name": "Tree Pruning",
+   "short": "Tree Pruning",
+   "img": "tree-pruning-dormant-crown",
+   "blurb": "Health and structure work: deadwood, crossing limbs, crown thinning, raising and careful reduction."
+  },
+  {
+   "slug": "stump-grinding",
+   "name": "Stump Grinding & Removal",
+   "short": "Stump Grinding",
+   "img": "stump-grinding-tracked-grinder",
+   "blurb": "Stumps ground below grade so you can seed, plant or simply mow straight across."
+  },
+  {
+   "slug": "emergency-tree-service",
+   "name": "Emergency Tree Service",
+   "short": "Emergency Tree Service",
+   "img": "emergency-tree-across-driveway",
+   "blurb": "Storm-damaged, fallen and hanging trees assessed and cleared with safety ahead of speed."
+  }
  ],
  "images": {
   "hero-arborists-assessing-tree": "Two tree workers in climbing gear and helmets studying a tall conifer before starting a removal",
@@ -38,6 +103,21 @@
   "equipment-wood-chipper-autumn": "Crew member feeding brush into an orange wood chipper beside a pile of fresh chips",
   "winter-snow-loaded-branches-home": "Snow-loaded branches hanging in front of a house in winter",
   "winter-fallen-tree-snow": "Fallen tree lying in snow among bare hardwoods",
-  "storm-split-mature-tree": "Mature tree with a large limb torn down across a fence line"
+  "storm-split-mature-tree": "Mature tree with a large limb torn down across a fence line",
+  "home-white-colonial-mature-trees": "White colonial house framed by mature shade trees",
+  "home-brick-house-tall-pines": "Brick home with a cobblestone drive beneath tall pines",
+  "home-brick-house-shade-tree": "Brick house with a large shade tree on the front lawn",
+  "autumn-maple-lined-street": "Maples in fall color along a residential street",
+  "autumn-aerial-wooded-home": "Aerial view of a home surrounded by trees in autumn color",
+  "crew-lift-removing-tree-sections": "Two workers in a lift removing sections of a tall tree",
+  "arborist-with-chainsaw-beside-trunk": "Arborist in a helmet holding a chainsaw beside a large trunk",
+  "arborist-roped-in-beech-crown": "Arborist roped into the crown of a large beech",
+  "pruning-saw-cutting-small-branch": "Folding pruning saw cutting a small lichen-covered branch",
+  "cut-log-rounds-pile": "Pile of freshly cut log rounds on grass",
+  "cut-trunk-sections-on-lawn": "Cut trunk sections standing on a lawn after a removal",
+  "bucket-lift-worker-blue-sky": "Worker in a bucket lift reaching a tall tree under blue sky",
+  "wood-chipper-trailer-loaded": "Wood chipper and trailer loaded with branches at the curb",
+  "man-sawing-overhead-branch": "Man sawing an overhead branch on a bare tree",
+  "lawn-conifer-mulched-bed": "Conifer in a mulched bed on a well-kept front lawn"
  }
 }

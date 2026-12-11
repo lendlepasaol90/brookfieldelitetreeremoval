@@ -16,6 +16,7 @@ In Brookfield the trees we are asked about most often are ash killed by emerald 
 We remove trees for homeowners, landlords, builders, churches, condominium associations and commercial property managers throughout Brookfield and the surrounding communities.
 
 ## Types of tree removal we handle | plain
+@img cut-log-rounds-pile
 No two removals are quite alike, but most fit one or more of these descriptions.
 
 ### Residential tree removal
@@ -85,11 +86,13 @@ The technique is matched to the tree and the yard. These are the methods we use 
 On the ground you will see chainsaws in several sizes, lowering ropes and blocks, a chipper, and a truck or loader for the wood. Every worker in the drop zone wears a helmet, eye and ear protection and cut-resistant legwear.
 
 ## Protecting your property
+@img home-brick-house-tall-pines
 A clean removal is one where the only evidence afterward is the missing tree. To get there we plan the route equipment will take and protect it, lower instead of drop when anything fragile is in range, and keep heavy machines off saturated lawns where we can. Winter removals over frozen ground are especially kind to turf. If there is something we cannot see, such as an irrigation line, an invisible pet fence, a shallow drain tile or a septic field, please point it out during the site walk so we can route around it.
 
 When a neighbor's property is involved, for example a trunk on the lot line or limbs that have to be lowered onto their side, it is best to speak with them before the work date. We are happy to explain the plan to both households.
 
 ## Safety considerations
+@img crew-lift-removing-tree-sections
 Tree removal sits near the top of the list of hazardous trades, and nearly all the serious accidents involve the same few causes: falls, struck-by injuries from limbs and trunks, and contact with electricity. That is the reason we advise so firmly against do-it-yourself removals of anything larger than a small ornamental.
 
 - Keep children, pets and onlookers indoors or well outside the marked work zone

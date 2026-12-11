@@ -49,6 +49,7 @@ Dead limbs are taken back to live wood. This is the one kind of trimming that ca
 One note on wires: the service line running from the pole to your house can sometimes be worked around with the utility's cooperation, but branches near the primary lines along the street are the utility's to manage. Contact We Energies about those.
 
 ## The benefits of regular trimming | plain
+@img home-brick-house-shade-tree
 - A cleaner roof and gutters, and less wear on shingles
 - Fewer dead limbs waiting for the next wind storm
 - More sunlight reaching the lawn and garden beds
@@ -65,6 +66,7 @@ A common request is to "thin it out" or "take a lot off so we don't have to do t
 So we work to a few rules. We remove only what the goal requires. We do not top trees, which means cutting main limbs back to stubs. We do not "lion-tail" branches by stripping all the interior growth and leaving a tuft at the end. And we will say so if the trimming you have in mind would harm the tree, and suggest another way to get the result you are after. Sometimes that is a lighter trim now and another in two or three years. Occasionally the honest answer is that the tree is too big for the spot, and removal and replanting would serve you better than fighting it every season.
 
 ## Seasonal trimming considerations in Wisconsin
+@img man-sawing-overhead-branch
 Timing depends on the species and on the reason for the work.
 
 **Late fall and winter** suit most deciduous trees. With the leaves gone the branch structure is easy to read, insects and disease organisms are inactive, and frozen ground protects the lawn from foot and equipment traffic.
